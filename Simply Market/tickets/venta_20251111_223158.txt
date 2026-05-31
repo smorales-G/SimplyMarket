@@ -1,0 +1,10 @@
+Simply Market - Comprobante de venta
+Fecha: 2025-11-11 22:31:56
+Cliente: Particular
+Comprobante: Factura C - IVA 21.00%
+----------------------------------------
+- bolsa de papa x1 @ 80.00 = 80.00
+----------------------------------------
+Subtotal: $80.00
+IVA (21.00%): $16.80
+Total: $96.80

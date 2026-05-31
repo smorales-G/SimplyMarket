@@ -1,0 +1,10 @@
+Simply Market - Comprobante de venta
+Fecha: 2025-11-11 20:51:14
+Cliente: Particular
+Comprobante: Factura B - IVA 21.00%
+----------------------------------------
+- papa x4 @ 122.00 = 488.00
+----------------------------------------
+Subtotal: $488.00
+IVA (21.00%): $102.48
+Total: $590.48

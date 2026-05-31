@@ -1,0 +1,5 @@
+# Estilos modernos para Tkinter (Windows 11-like)
+sv-ttk>=2.6
+
+# Necesario solo para generar el ejecutable (.exe) con build_exe.bat
+pyinstaller>=6.0

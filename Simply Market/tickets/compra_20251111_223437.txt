@@ -1,0 +1,10 @@
+Simply Market - Registro de compra
+Fecha: 2025-11-11 22:34:31
+Proveedor: peneedor generico
+Producto: bolsa de papa
+Cantidad: 10
+Costo unitario: $20.00
+----------------------------------------
+Subtotal: $200.00
+IVA (21.00%): $42.00
+Total: $242.00

@@ -1,0 +1,10 @@
+Simply Market - Registro de compra
+Fecha: 2025-11-11 20:54:23
+Proveedor: Franco Chad
+Producto: papa
+Cantidad: 5
+Costo unitario: $5.00
+----------------------------------------
+Subtotal: $25.00
+IVA (21.00%): $5.25
+Total: $30.25
